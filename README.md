@@ -43,10 +43,4 @@ Login and sign up
 Create, update, comment, and delete ticket
 ![Ticket CRUD](demo/ticket.gif)
 
-## License
 
-Distributed under the MIT License. See `LICENSE` for more information.
-
-## Contact
-
-Hazzill Rodriguez — [LinkedIn](https://www.linkedin.com/in/hazzillrodriguez/) — hazzillrodriguez@gmail.com
